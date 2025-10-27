@@ -1,6 +1,27 @@
-venv/
-__pycache__/
+# Python
 *.pyc
-uploads/
-resumes.db
+__pycache__/
+*.pyo
+*.pyd
+*.env
+*.venv
+env/
+venv/
+
+# Virtual environment
+venv/
+
+# Database files
+*.db
+*.sqlite3
+
+# VS Code settings
+.vscode/
+
+# Mac OS files
+.DS_Store
+
+# Logs
+*.log
+
 
