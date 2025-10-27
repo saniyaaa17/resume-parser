@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Resume Parsed</title>
+</head>
+<body>
+    <h1>Parsed Resume: {{ filename }}</h1>
+    <h2>Names:</h2>
+    <ul>
+        {% for name in parsed.names %}
+        <li>{{ name }}</li>
+        {% endfor %}
+    </ul>
+    <h2>Skills:</h2>
+    <ul>
+        {% for skill in parsed.skills %}
+        <li>{{ skill }}</li>
+        {% endfor %}
+    </ul>
+    <a href="{{ url_for('upload_resume') }}">Upload Another Resume</a>
+</body>
+</html>
+
+==
